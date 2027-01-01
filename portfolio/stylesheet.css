@@ -206,6 +206,7 @@ margin-left: 6vw;
   bottom: 0;
   left: 0;
   font-size: 14px;
+  margin-left: 6vw;
 }
 
 @media (max-width: 768px) {
@@ -248,7 +249,7 @@ margin-left: 6vw;
   #myNameSpelledWithTheNewSchoolFont {
     width: 90%;
     max-width: none;
-    margin: 20px 0 0 20px;
+    margin: 40px 0 0 20px;
   }
 
   #portfoliopic {
@@ -267,7 +268,7 @@ margin-left: 6vw;
     width: 60%;
     max-width: none;
     display: block;
-    margin: 0 20px 0 20px;
+    margin-left: 20px;
   }
 
   /* 5. Typography scaling */
