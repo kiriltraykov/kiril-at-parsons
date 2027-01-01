@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kiril-at-parsons.netlify.app/sitemap.xml
