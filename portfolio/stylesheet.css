@@ -169,6 +169,7 @@ border-radius: 12px;
 padding: 1%;
 margin-bottom: 2%;
 cursor: pointer;
+text-decoration: none;
 }
 
 .interactionprojectsClass p {
@@ -177,7 +178,6 @@ text-align: center;
 color: white;
 border-radius: 12px;
 margin-top: 0;
-text-decoration: none;
 }
 
 .interactionprojectsClass img, .typographyprojectsClass img {
@@ -192,7 +192,6 @@ text-align: center;
 color: black;
 border-radius: 12px;
 margin-top: 0;
-text-decoration: none;
 }
 
 #colorvideo {
