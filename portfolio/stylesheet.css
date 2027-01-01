@@ -152,6 +152,7 @@ h3 {
 .typographyprojectsClass:hover {
   transform: translateY(-4px);
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-decoration: none;
 }
 
 #interactionprojects, #typographyprojects {
@@ -176,6 +177,7 @@ text-align: center;
 color: white;
 border-radius: 12px;
 margin-top: 0;
+text-decoration: none;
 }
 
 .interactionprojectsClass img, .typographyprojectsClass img {
@@ -190,6 +192,7 @@ text-align: center;
 color: black;
 border-radius: 12px;
 margin-top: 0;
+text-decoration: none;
 }
 
 #colorvideo {
